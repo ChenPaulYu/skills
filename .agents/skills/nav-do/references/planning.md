@@ -105,7 +105,8 @@ Choose checks by the failure they could reveal. Cover applicable risks in three 
 
 For each material risk, name the scenario, expected observation and command or workflow. Keep
 verification proportional: a pure helper may need input/output checks; a UI interaction may need
-an interface pass at required sizes; an installed command needs invocation through its entry point.
+an interface pass at required sizes, plus a first-use check for a new screen: without being told
+where, can a first-time user find its main action (start, play, save) and see that it worked; an installed command needs invocation through its entry point.
 Build/typecheck contributes static evidence, not proof that the behavior is connected. A fake
 boundary can verify wiring while leaving native, physical-device or provider quality unverified;
 state the boundary rather than claiming full runtime acceptance.
