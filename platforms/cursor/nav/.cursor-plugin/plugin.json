@@ -1,6 +1,6 @@
 {
   "name": "nav",
-  "version": "0.31.2",
+  "version": "0.31.4",
   "description": "Keep code navigable: audit structure, implement and refactor with verification, reconcile explanations, and safely land verified work.",
   "author": {
     "name": "Paul",

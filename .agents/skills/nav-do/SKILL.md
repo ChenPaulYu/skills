@@ -14,7 +14,23 @@ Ground the request in the existing code and match verification to the agreed sco
 
 - **Behavior change or approach first:** Use the implementation workflow below. An approach-only request stays read-only until the user authorizes implementation.
 - **Behavior-preserving refactor:** Read `references/refactor-protocol.md`. Explain the boundary and observable contract, establish a pre-edit baseline, and repeat the same checks on the final change. Keep existing public entry points and data compatibility. If actually dispatching a bounded worker, read `references/worker-dispatch.md` at dispatch time.
-- **Docs or source headers against code:** Use `references/docs-render.md` and/or `references/header-render.md` for the requested surface. A check-only request writes nothing, including temporary generator output in the checkout. For an authorized update, account for the full requested batch, preserve dated history and plans, and verify generated content through its owner. Keep product code outside a docs-only change.
+- **Docs or source headers against code:** Use `references/docs-render.md` and/or `references/header-render.md` for the requested surface. The `doc` shortcut below requests a full usage-documentation update. A check-only request writes nothing, including temporary generator output in the checkout. For an authorized update, account for the full requested batch, preserve dated history and plans, and verify generated content through its owner. Keep product code outside a docs-only change.
+
+### `doc` — update the complete reader path
+
+Treat a `doc` argument to this skill (for example, `nav-do doc`) as an explicit
+request to update README and all related usage documentation against current code.
+Resolve the target from the user's project context and workspace binding, using the
+current code checkout when no other project is named; resolve ambiguity before editing.
+Default scope includes linked/nested user and developer guides, skill guidance and
+documented examples that explain the public behavior, in their maintained formats.
+Apply `references/docs-render.md` to inventory first, reconcile every scoped file,
+verify examples/links, and report updated, checked/current, retained and unverified
+documents with evidence and limits. An inventory or sampled review alone is unfinished.
+
+Explicit modifiers take precedence: `doc README.md` narrows the update to that file;
+`doc check` or "only check / do not edit" selects the read-only procedure. This
+shortcut authorizes document updates, not product behavior changes or publication.
 
 ## Before the first edit: find the work item
 
