@@ -24,13 +24,13 @@ A quick lookup for the highest-frequency intents — full plugin tables and per-
 ## What's in here
 
 <!-- BEGIN GENERATED catalog-plugins -->
-Catalog: 4 plugins · 15 skills.
+Catalog: 4 plugins · 14 skills.
 
 | Plugin | Version | Skills | What it covers |
 |---|---:|---:|---|
 | [`nav`](plugins/nav/) | 0.32.0 | 3 | **Keep code navigable** — audit architecture, do verified changes and explanation updates, and safely ship. |
 | [`shape`](plugins/shape/) | 0.41.0 | 3 | **Keep work resumable** — add ideas and tasks, view progress, advance work, and tend records. |
-| [`frame`](plugins/frame/) | 0.19.0 | 5 | **The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). Two forms to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door), `tinker` (an object to poke). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; forms and entry don't. Renamed from `think`. |
+| [`frame`](plugins/frame/) | 0.20.0 | 4 | **The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). One form to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; the form and entry don't. Renamed from `think`. |
 | [`seek`](plugins/seek/) | 0.3.0 | 4 | **Find an answer** — clarify, compare, measure and try real workflows with lightweight methods. |
 <!-- END GENERATED catalog-plugins -->
 
@@ -51,10 +51,10 @@ Skills come in two invocation categories ([ADR-002](docs/adr/002-skill-three-lay
 
 Use `/shape:tend` once to connect a code repository to its selected home workspace: reuse an existing registration, add only the needed project entry and portable instruction pointer, then verify the real read path. It does not scaffold an environment or migrate legacy records (ADR-015). Ordinary status reads and record saves do not enroll projects automatically.
 
-Ask `/nav:ship` to land finished work ("幫我 commit -> push -> merge，然後把沒在用的 branch 刪一刪"); it merges into main by default, opens a PR only when the project requires one, deletes only merged branches, and runs the tail documented in the project's `## Ship` section (ADR-004). Ask `/frame:unfold` for a layered walkthrough ("用 progressive disclosure 帶我認識 X", "walk me through X") and `/frame:tinker` for an object you can poke; a single explanation or ELI5 stays with `/frame:analogize`. Frame and shape no longer end by forcing a next-action menu. If your request already authorizes the next scoped step, the agent continues in the ordinary workflow; if you asked only for analysis or a mockup, that does not grant build authority. When a consequential choice or missing run authority remains, the agent asks a concise question instead of presenting a generic menu (ADR-010).
+Ask `/nav:ship` to land finished work ("幫我 commit -> push -> merge，然後把沒在用的 branch 刪一刪"); it merges into main by default, opens a PR only when the project requires one, deletes only merged branches, and runs the tail documented in the project's `## Ship` section (ADR-004). Ask `/frame:unfold` for a layered walkthrough ("用 progressive disclosure 帶我認識 X", "walk me through X"); a single explanation or ELI5 stays with `/frame:analogize`. Frame and shape no longer end by forcing a next-action menu. If your request already authorizes the next scoped step, the agent continues in the ordinary workflow; if you asked only for analysis or a mockup, that does not grant build authority. When a consequential choice or missing run authority remains, the agent asks a concise question instead of presenting a generic menu (ADR-010).
 
 <!-- BEGIN GENERATED catalog-skills -->
-Catalog skills: 15 active skills.
+Catalog skills: 14 active skills.
 
 ### `nav`
 
@@ -80,7 +80,6 @@ Catalog skills: 15 active skills.
 - `/frame:orthogonal` — factor a tangled phenomenon into mutually-independent (orthogonal) axes; verify the independence (move one, the others stay put) and name what was conflated; in-chat
 - `/frame:analogize` — on explicit request, build a checked analogy for a concept you already understand: compare candidates, verify the mapping against the real structure, pick on fit, and name where the winner breaks; in-chat
 - `/frame:unfold` — walk someone through an unfamiliar repository, library, paper, book, or concept by progressive disclosure: skeleton first, one layer per turn, each term glossed at first use, claims marked recorded/inferred/unknown, the learner's questions setting depth, a named checkpoint, and a form chosen per layer. Distinct from `/frame:analogize`, which gives a single explanation
-- `/frame:tinker` — build a small interactive object to understand why something behaves as it does: one primary control, a visible before/after, details revealed as asked, persistent across turns, with an honest note where it simplifies. Output is an interactive HTML page handed over as a URL
 
 ### `seek`
 

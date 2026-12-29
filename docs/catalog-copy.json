@@ -121,20 +121,19 @@
     },
     "frame": {
       "readme": {
-        "summary": "**The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). Two forms to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door), `tinker` (an object to poke). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; forms and entry don't. Renamed from `think`.",
+        "summary": "**The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). One form to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; the form and entry don't. Renamed from `think`.",
         "skills": {
           "first-principles": "strip a question to its irreducible axioms, rebuild from them, and surface where that diverges from convention; analysis stays in-chat unless continuation was already authorized",
           "orthogonal": "factor a tangled phenomenon into mutually-independent (orthogonal) axes; verify the independence (move one, the others stay put) and name what was conflated; in-chat",
           "analogize": "on explicit request, build a checked analogy for a concept you already understand: compare candidates, verify the mapping against the real structure, pick on fit, and name where the winner breaks; in-chat",
-          "unfold": "walk someone through an unfamiliar repository, library, paper, book, or concept by progressive disclosure: skeleton first, one layer per turn, each term glossed at first use, claims marked recorded/inferred/unknown, the learner's questions setting depth, a named checkpoint, and a form chosen per layer. Distinct from `/frame:analogize`, which gives a single explanation",
-          "tinker": "build a small interactive object to understand why something behaves as it does: one primary control, a visible before/after, details revealed as asked, persistent across turns, with an honest note where it simplifies. Output is an interactive HTML page handed over as a URL"
+          "unfold": "walk someone through an unfamiliar repository, library, paper, book, or concept by progressive disclosure: skeleton first, one layer per turn, each term glossed at first use, claims marked recorded/inferred/unknown, the learner's questions setting depth, a named checkpoint, and a form chosen per layer. Distinct from `/frame:analogize`, which gives a single explanation"
         }
       },
       "site": {
         "layer": "foundation",
         "blurb": {
-          "en": "The understanding family: lenses to see a problem (first-principles strips assumptions and rebuilds; orthogonal factors independent axes), forms to present an answer already in hand (analogize builds a checked analogy and is the ELI5 door; draw chooses the picture and medium; tinker builds a small object to poke), and one entry (unfold walks a repository, paper, book, or concept one layer per turn, skeleton first, choosing a form per layer). unfold applies the forms by bundled protocol, never by calling a skill (ADR-010). ADR-010 still governs output: structure scales to the question. Analysis-only requests do not grant build authority. Standalone. Renamed from think; see frame/CLAUDE.md + ADR-010/009/012/006 + the rename ADR.",
-          "zh": "理解家族：lens 用來看清問題（first-principles 拆假設並重建；orthogonal 拆獨立軸）、form 用來呈現手上已有的答案（analogize 做檢查過的類比，也是 ELI5 的入口；draw 選圖形與媒介；tinker 做一個可以動手玩的小物件）、一個入口（unfold 用 progressive disclosure 帶你認識 repo、論文、書或概念：先骨架、一回合一層、每層選一種形式）。unfold 以內附協議套用各 form，不呼叫其他 skill（ADR-010）。輸出仍依 ADR-010 隨問題大小調整；只要求分析不授權 build。獨立。由 think 改名；見 frame/CLAUDE.md + ADR-010/009/012/006 + 改名 ADR。"
+          "en": "The understanding family: lenses to see a problem (first-principles strips assumptions and rebuilds; orthogonal factors independent axes), a form to present an answer already in hand (analogize builds a checked analogy and is the ELI5 door), and one entry (unfold walks a repository, paper, book, or concept one layer per turn, skeleton first, choosing a form per layer). unfold applies the forms by bundled protocol, never by calling a skill (ADR-010). ADR-010 still governs output: structure scales to the question. Analysis-only requests do not grant build authority. Standalone. Renamed from think; see frame/CLAUDE.md + ADR-010/009/012/006 + the rename ADR.",
+          "zh": "理解家族：lens 用來看清問題（first-principles 拆假設並重建；orthogonal 拆獨立軸）、form 用來呈現手上已有的答案（analogize 做檢查過的類比，也是 ELI5 的入口）、一個入口（unfold 用 progressive disclosure 帶你認識 repo、論文、書或概念：先骨架、一回合一層、每層選一種形式）。unfold 以內附協議套用各 form，不呼叫其他 skill（ADR-010）。輸出仍依 ADR-010 隨問題大小調整；只要求分析不授權 build。獨立。由 think 改名；見 frame/CLAUDE.md + ADR-010/009/012/006 + 改名 ADR。"
         },
         "skills": {
           "first-principles": [
@@ -164,13 +163,6 @@
               "en": "Walk someone through an unfamiliar project, paper, book or concept one layer per turn, skeleton first.",
               "zh": "一次一層，帶你認識陌生的專案、論文或概念。"
             }
-          ],
-          "tinker": [
-            "",
-            {
-              "en": "Build a small interactive object with one control so the learner sees why something behaves as it does.",
-              "zh": "做一個能調的小東西，讓你看出為什麼會這樣。"
-            }
           ]
         },
         "files": [],
@@ -183,8 +175,8 @@
             "zh": "理解它"
           },
           "desc": {
-            "en": "Understanding family: first-principles and orthogonal see a problem; analogize, draw, and tinker present an answer; unfold walks a subject one layer per turn and applies the forms by bundled protocol. Reasoning checks remain, but output scales to the question. Analysis alone grants no build authority; ADR-010.",
-            "zh": "理解家族：first-principles 與 orthogonal 看清問題；analogize、draw、tinker 呈現答案；unfold 一回合一層地帶人走過一個主題，並以內附協議套用各 form。保留實質檢查，呈現隨問題大小調整。單純分析不授權實作；ADR-010、ADR-010。"
+            "en": "Understanding family: first-principles and orthogonal see a problem; analogize presents an answer; unfold walks a subject one layer per turn and applies the forms by bundled protocol. Reasoning checks remain, but output scales to the question. Analysis alone grants no build authority; ADR-010.",
+            "zh": "理解家族：first-principles 與 orthogonal 看清問題；analogize 呈現答案；unfold 一回合一層地帶人走過一個主題，並以內附協議套用各 form。保留實質檢查，呈現隨問題大小調整。單純分析不授權實作；ADR-010、ADR-010。"
           }
         }
       }

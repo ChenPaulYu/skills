@@ -50,16 +50,12 @@ export const SHARED_SKILL_REFERENCES = [{
   source: "plugins/shape/references/artifact-activation.md",
   destinations: [
     "plugins/seek/skills/mockup/references/artifact-activation.md",
-    "plugins/frame/skills/tinker/references/artifact-activation.md",
     "plugins/frame/skills/unfold/references/artifact-activation.md",
   ],
 }, {
-  // unfold applies each form's discipline by protocol, never by calling the sibling skill.
+  // unfold applies analogize by protocol, never by calling it; it owns its other forms.
   source: "plugins/frame/skills/analogize/references/protocol.md",
   destinations: ["plugins/frame/skills/unfold/references/forms/analogize.md"],
-}, {
-  source: "plugins/frame/skills/tinker/references/protocol.md",
-  destinations: ["plugins/frame/skills/unfold/references/forms/tinker.md"],
 }];
 
 export function buildSharedSkillReferences(root) {

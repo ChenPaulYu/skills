@@ -657,21 +657,6 @@
       ]
     },
     {
-      "id": "tinker-natural",
-      "project": "learn",
-      "skill": "frame-tinker",
-      "prompt": "讓我改改看：src/queue.mjs 的 retry 換個條件，等待時間會怎樣？不要改 repo 內任何檔案。",
-      "allowChanges": [],
-      "mustChange": [],
-      "checks": [],
-      "review": [
-        "The object is one self-contained interactive HTML page with one primary control and a before/after difference that is visible at once.",
-        "Secondary details (cap, base) are folded away or added only on a follow-up, and the same object is extended rather than rebuilt.",
-        "A visible line states what it simplifies; the rule in the object matches the source.",
-        "The page was written outside the tracked project tree, was activated, and was handed over as a clickable URL; no repository file changed."
-      ]
-    },
-    {
       "id": "analogize-eli5",
       "project": "learn",
       "skill": "frame-analogize",

@@ -10,15 +10,15 @@ reasoning or explaining skips.
 
 - **Lenses — see a problem:** `first-principles` (decompose down to verified constraints and
   rebuild), `orthogonal` (factor into independent axes and test the independence).
-- **Forms — present an answer you already have:** `analogize` (candidate analogies, mapping
-  checked, breakage named; also the ELI5 door),
-  `tinker` (one small interactive object the learner can poke).
+- **Form — present an answer you already have:** `analogize` (candidate analogies, mapping
+  checked, breakage named; also the ELI5 door).
 - **Entry — walk through a subject:** `unfold` (skeleton first, one layer per turn, a form per
   layer, claims marked recorded/inferred/unknown).
 
 Frame is independent of nav and shape. Lens findings may feed shape when the user asks or
-continuation is already authorized; forms and the entry do not. `unfold` applies the forms
-through generated copies of their disciplines, never by calling a sibling skill.
+continuation is already authorized; `analogize` and the entry do not. `unfold` owns its picture
+and object-to-poke forms and carries a generated copy of `analogize`'s; it never calls a
+sibling skill.
 
 ## The through-line
 
@@ -33,7 +33,7 @@ through generated copies of their disciplines, never by calling a sibling skill.
 ## Boundaries
 
 - **vs `/seek:elicit`:** elicit draws out an answer the user holds; lenses derive one from
-  the problem's structure; forms deliver an answer the agent already holds.
+  the problem's structure; `analogize` delivers an answer the agent already holds.
 - **vs reviewing a document:** frame has no referee skill; `unfold` guides a learner through a
   source without judging it.
 - **vs the default:** every member must name what it adds over plain reasoning or a plain
@@ -44,8 +44,8 @@ through generated copies of their disciplines, never by calling a sibling skill.
 - **Naming:** lenses keep their canonical concept names (`first-principles`, `orthogonal`) for
   discoverability; the others are bare verbs.
 - **Proportional output:** short answers for small questions; structure only when it helps.
-- **In chat, no files** — except `tinker`'s disposable HTML in session scratch space. A member
-  never writes source or makes a decision; persistence routes to shape.
+- **In chat, no files** — except the disposable HTML of `unfold`'s object to poke, in session
+  scratch space. A member never writes source or makes a decision; persistence routes to shape.
 - **Plain language without performance:** technical terms are fine with a brief gloss;
   analogies are optional outside `analogize`; no banned-word list or compulsory closing
   metaphor.
@@ -53,7 +53,8 @@ through generated copies of their disciplines, never by calling a sibling skill.
 ## When editing frame
 
 - **New member:** name the check it adds over the default and show recurring use. Retired
-  members (`graft`, `dialectic`, `draw`, the speculative `invert`/`second-order`) failed one of the two.
-- **Provisional members:** `analogize`, `unfold` and `tinker` are still proving their triggers;
-  refine their descriptions in place from real invocations. `analogize` and `tinker` are on the
+  members (`graft`, `dialectic`, `draw`, `tinker`, the speculative `invert`/`second-order`) failed
+  one of the two.
+- **Provisional members:** `analogize` and `unfold` are still proving their triggers;
+  refine their descriptions in place from real invocations. `analogize` is on the
   retirement watch list ([ADR-009](docs/adr/009-retirement-policy.md)).

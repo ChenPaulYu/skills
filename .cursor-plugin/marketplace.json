@@ -11,8 +11,8 @@
     {
       "name": "frame",
       "source": "frame",
-      "description": "Apply an explicit, named frame that adds substantive reasoning checks without a fixed output worksheet — to a problem (three reasoning lenses: first-principles, orthogonal, dialectic) or to an answer you already have (analogize — a stress-tested analogy; draw — render it, with the form chosen by the kind of knowledge). Lenses feed shape one-way; analogize does not. Standalone. Renamed from think.",
-      "version": "0.19.0"
+      "description": "Help someone understand something: two lenses on a problem (first-principles, orthogonal), a checked analogy for an answer you already have (analogize), and a guided walkthrough one layer per turn (unfold). Lenses can feed shape; analogize and unfold do not. Standalone.",
+      "version": "0.20.0"
     },
     {
       "name": "nav",
