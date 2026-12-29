@@ -121,14 +121,13 @@
     },
     "frame": {
       "readme": {
-        "summary": "**The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). Three forms to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door), `draw` (the picture and its medium), `tinker` (an object to poke). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; forms and entry don't. Renamed from `think`.",
+        "summary": "**The understanding family** — help someone understand something. Two lenses to see a problem: `first-principles` (decompose down — strip to axioms, rebuild, surface divergence) and `orthogonal` (decompose sideways — factor a tangle into mutually-independent axes). Two forms to present an answer you already have: `analogize` (a checked analogy; also the ELI5 door), `tinker` (an object to poke). One entry, `unfold`, walks a repository, paper, book, or concept through one layer per turn, choosing a form per layer. Lenses feed `shape` only when continuation is already authorized or the user asks; forms and entry don't. Renamed from `think`.",
         "skills": {
           "first-principles": "strip a question to its irreducible axioms, rebuild from them, and surface where that diverges from convention; analysis stays in-chat unless continuation was already authorized",
           "orthogonal": "factor a tangled phenomenon into mutually-independent (orthogonal) axes; verify the independence (move one, the others stay put) and name what was conflated; in-chat",
           "analogize": "on explicit request, build a checked analogy for a concept you already understand: compare candidates, verify the mapping against the real structure, pick on fit, and name where the winner breaks; in-chat",
-          "draw": "render something you already understand so it lands for someone else, with the form chosen by the kind of knowledge; terminal-first, escalating to an interactive artifact only when interaction changes visible state or the user asks. Distinct from `/seek:mockup`, which renders candidates so a decision can be picked — here the artifact is the explanation",
           "unfold": "walk someone through an unfamiliar repository, library, paper, book, or concept by progressive disclosure: skeleton first, one layer per turn, each term glossed at first use, claims marked recorded/inferred/unknown, the learner's questions setting depth, a named checkpoint, and a form chosen per layer. Distinct from `/frame:analogize`, which gives a single explanation",
-          "tinker": "build a small interactive object to understand why something behaves as it does: one primary control, a visible before/after, details revealed as asked, persistent across turns, with an honest note where it simplifies. Output is an interactive HTML page handed over as a URL. Distinct from `/seek:mockup` (render to decide) and `/frame:draw` (choose a picture)"
+          "tinker": "build a small interactive object to understand why something behaves as it does: one primary control, a visible before/after, details revealed as asked, persistent across turns, with an honest note where it simplifies. Output is an interactive HTML page handed over as a URL"
         }
       },
       "site": {
@@ -157,13 +156,6 @@
             {
               "en": "Explain something that is not landing, in plain words with a checked analogy.",
               "zh": "你聽不懂時，用白話和檢查過的比喻再講一次。"
-            }
-          ],
-          "draw": [
-            "",
-            {
-              "en": "Pick the right picture and medium for something already understood, then make it.",
-              "zh": "選對圖的種類和媒介，再把它畫出來。"
             }
           ],
           "unfold": [

@@ -11,7 +11,7 @@ reasoning or explaining skips.
 - **Lenses — see a problem:** `first-principles` (decompose down to verified constraints and
   rebuild), `orthogonal` (factor into independent axes and test the independence).
 - **Forms — present an answer you already have:** `analogize` (candidate analogies, mapping
-  checked, breakage named; also the ELI5 door), `draw` (the right picture and medium),
+  checked, breakage named; also the ELI5 door),
   `tinker` (one small interactive object the learner can poke).
 - **Entry — walk through a subject:** `unfold` (skeleton first, one layer per turn, a form per
   layer, claims marked recorded/inferred/unknown).
@@ -53,7 +53,7 @@ through generated copies of their disciplines, never by calling a sibling skill.
 ## When editing frame
 
 - **New member:** name the check it adds over the default and show recurring use. Retired
-  members (`graft`, `dialectic`, the speculative `invert`/`second-order`) failed one of the two.
+  members (`graft`, `dialectic`, `draw`, the speculative `invert`/`second-order`) failed one of the two.
 - **Provisional members:** `analogize`, `unfold` and `tinker` are still proving their triggers;
-  refine their descriptions in place from real invocations. `analogize` and `draw` are on the
+  refine their descriptions in place from real invocations. `analogize` and `tinker` are on the
   retirement watch list ([ADR-009](docs/adr/009-retirement-policy.md)).

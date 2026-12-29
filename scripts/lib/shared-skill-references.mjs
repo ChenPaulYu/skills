@@ -58,9 +58,6 @@ export const SHARED_SKILL_REFERENCES = [{
   source: "plugins/frame/skills/analogize/references/protocol.md",
   destinations: ["plugins/frame/skills/unfold/references/forms/analogize.md"],
 }, {
-  source: "plugins/frame/skills/draw/references/forms.md",
-  destinations: ["plugins/frame/skills/unfold/references/forms/draw.md"],
-}, {
   source: "plugins/frame/skills/tinker/references/protocol.md",
   destinations: ["plugins/frame/skills/unfold/references/forms/tinker.md"],
 }];

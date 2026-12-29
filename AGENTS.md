@@ -105,7 +105,7 @@ skills: [`authoring-failure-modes.md`](docs/authoring-failure-modes.md).
 - **Retirement (ADR-009):** three months of zero fires in the monthly ledger
   (`node scripts/skill-usage.mjs --write`, read the last three `docs/usage/` snapshots) demotes
   a model-invoked skill to summon-only; deletion also needs the three-causes check. Watch list:
-  `frame-analogize`, `frame-draw`.
+  `frame-analogize`, `frame-tinker`.
 
 ## Where things live
 
