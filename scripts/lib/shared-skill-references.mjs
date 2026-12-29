@@ -8,7 +8,7 @@ import { chmodSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, st
 import { dirname, join } from "node:path";
 
 const WORK_CONSUMERS = [
-  ...["add", "view", "next", "tend"].map(skill => `plugins/shape/skills/${skill}`),
+  ...["add", "view", "tend"].map(skill => `plugins/shape/skills/${skill}`),
   ...["do", "ship"].map(skill => `plugins/nav/skills/${skill}`),
 ];
 const SEEK_CONSUMERS = ["elicit", "mockup", "probe", "dogfood"]

@@ -1,6 +1,6 @@
 ---
 name: first-principles
-description: "Rebuild a question from verified constraints and distinguish the result from convention. Use for first-principles reasoning or 從第一性原理想; this analyzes the user's problem rather than auditing a source document."
+description: "Rebuild an answer from what must be true instead of what is usually done. Load before answering why something is needed at all: 從第一性原理想, 為什麼一定要, 從頭想一次. Splitting mixed concerns is /frame:orthogonal."
 ---
 
 # First principles — rebuild from what must hold

@@ -47,8 +47,8 @@
     ]
   },
   "metadata_policy": {
-    "description_source": "platforms/codex/descriptions.json",
-    "description_strategy": "Codex-only, trigger-first summaries; Claude descriptions remain unchanged",
+    "description_source": "plugins/<plugin>/skills/<skill>/SKILL.md",
+    "description_strategy": "One source description for every host; platforms/codex/descriptions.json holds only Codex-specific overrides",
     "single_active_copy": true
   },
   "install_profiles": {
@@ -61,8 +61,7 @@
       "skills": [
         "nav-do",
         "shape-add",
-        "shape-view",
-        "shape-next"
+        "shape-view"
       ]
     },
     "build": {

@@ -1,6 +1,6 @@
 ---
 name: analogize
-description: "Explain a settled concept through a checked analogy and name where it breaks. Use for ELI5 or 用比喻解釋; deciding the underlying concept belongs elsewhere."
+description: "Explain something that is not landing, in plain words with a checked analogy. Load before re-explaining: 看不懂, 聽不懂, 白話一點, 用比喻, ELI5. A guided tour of a whole subject is /frame:unfold; a one-line definition needs no skill."
 ---
 
 # Analogize — explain through a checked comparison

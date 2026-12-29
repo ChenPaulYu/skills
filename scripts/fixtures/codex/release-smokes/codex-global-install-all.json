@@ -14,14 +14,13 @@
     "nav-do",
     "shape-add"
   ],
-  "expect_skill_count": 17,
+  "expect_skill_count": 16,
   "expect_skills": [
     "nav-audit",
     "nav-do",
     "nav-ship",
     "shape-add",
     "shape-tend",
-    "shape-next",
     "seek-elicit",
     "seek-mockup",
     "seek-probe",

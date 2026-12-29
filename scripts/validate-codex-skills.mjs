@@ -178,17 +178,12 @@ function validateCodexManifestMetadata() {
 
 function validateCodexProjection(pluginSkills) {
   const expected = new Set(pluginSkills.map((item) => item.flat));
-  const descriptions = CODEX_PROJECTION.descriptions.skills ?? {};
-  const described = new Set(Object.keys(descriptions));
+  const overrides = CODEX_PROJECTION.descriptions.skills ?? {};
+  const descriptions = effectiveCodexDescriptions(pluginSkills);
   const maxPerSkill = CODEX_PROJECTION.descriptions.max_chars_per_skill;
   const maxTotal = CODEX_PROJECTION.descriptions.max_total_chars;
 
-  for (const name of expected) {
-    if (!described.has(name)) {
-      errors.push(`platforms/codex/descriptions.json is missing ${name}`);
-    }
-  }
-  for (const name of described) {
+  for (const name of Object.keys(overrides)) {
     if (!expected.has(name)) {
       errors.push(`platforms/codex/descriptions.json has stale unknown skill ${name}`);
     }
@@ -223,8 +218,17 @@ function validateCodexProjection(pluginSkills) {
   }
 }
 
+/** What Codex actually sees: the generated description, whether it came from the source skill or an override. */
+function effectiveCodexDescriptions(pluginSkills) {
+  return Object.fromEntries(pluginSkills.map(({ flat }) => {
+    const path = join(ROOT, ".agents", "skills", flat, "SKILL.md");
+    const line = existsSync(path) ? readFileSync(path, "utf8").match(/^description:\s*(".*")$/m) : null;
+    return [flat, line ? JSON.parse(line[1]) : ""];
+  }));
+}
+
 function printMetadataAudit(pluginSkills) {
-  const descriptions = CODEX_PROJECTION.descriptions.skills;
+  const descriptions = effectiveCodexDescriptions(pluginSkills);
   const lengths = Object.entries(descriptions).map(([name, value]) => [name, value.length]);
   const total = lengths.reduce((sum, [, length]) => sum + length, 0);
   const longest = lengths.sort((a, b) => b[1] - a[1])[0];

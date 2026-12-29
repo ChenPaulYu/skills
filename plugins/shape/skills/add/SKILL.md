@@ -1,6 +1,6 @@
 ---
 name: add
-description: "Save ideas, working thoughts or retained project docs, define pending work, or update its original record. Use for add this, save this or wrap this round; viewing belongs to shape-view and execution to nav-do."
+description: "Save an idea, decision, task, document or progress to the project's records. Load before writing it down: 記下來, 幫我記錄, 開一張任務, 存回任務. Reading records is /shape:view; doing the work is /nav:do."
 ---
 
 # Add — keep an idea or work worth resuming

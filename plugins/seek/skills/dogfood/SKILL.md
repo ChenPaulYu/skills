@@ -1,6 +1,6 @@
 ---
 name: dogfood
-description: "Use a built feature through its real interface to find reproducible friction and missing user paths. Use for try it or dogfood; testing an undecided claim belongs to seek-probe."
+description: "Use a built feature the way a real user would and report where it hurts. Load before trying the product yourself: 實際用一遍, 哪裡不順, 假裝第一次用. Testing one specific claim is /seek:probe."
 ---
 
 

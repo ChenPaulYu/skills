@@ -27,9 +27,9 @@ links remain source paths; runtime skill guidance still undergoes normal host tr
 (ADR-002).
 
 1. **One active copy per skill.** Never install the same generated name in both `~/.agents/skills` and `~/.codex/skills`. Prefer `--global-root codex` when Cursor plugins are also global (Cursor scans `~/.agents/skills` by default). Project and global copies also overlap while that project is open, so prefer a small global profile when not using the Cursor-safe root.
-2. **Codex descriptions are sidecars.** `platforms/codex/descriptions.json` owns short, trigger-first descriptions. Claude descriptions remain complete and unchanged. Whenever a Claude skill's routing semantics or frontmatter description changes, review its Codex sidecar in the same change; leaving the sidecar text unchanged is a deliberate review result, never an omission.
+2. **One description per skill.** The source `SKILL.md` frontmatter owns the description for every host. `platforms/codex/descriptions.json` holds only overrides for a Codex-specific need and is normally empty; two hand-kept copies had drifted, so Codex kept routing on old text after a source rewrite.
 3. **Front-load discrimination.** State the object, action, and strongest trigger first. Put examples, anti-triggers, sibling boundaries, and procedure in the body.
-4. **Budget mechanically.** Every description is at most 240 characters and the full marketplace sidecar is at most 7,000 characters. The validator rejects missing, stale, or oversized entries.
+4. **Budget mechanically.** Every generated description is at most 240 characters and the full marketplace total is at most 7,000 characters. The validator rejects oversized descriptions and overrides for unknown skills.
 5. **Install by need.** Use `minimal`, `build`, `research`, or `collaboration`; reserve `all` for environments that truly need the full roster. `all-without-fathom` remains as a backward-compatible alias of `all` after the Fathom study workflow retirement, and `project-only` clears generator-managed global copies when a project's own `.agents/skills` is sufficient.
 
 Audit the current projection and global duplicates:
@@ -123,8 +123,8 @@ The supervisor must inspect the diff and rerun proportionate verification. A wor
 
 ## Change procedure
 
-1. Read the Claude source and classify each construct as portable core, mechanical syntax, host capability, or unsupported. If routing semantics or a source frontmatter description changed, review every affected entry in `platforms/codex/descriptions.json` before continuing.
-2. Add or update the Codex-only projection rule. Do not edit the generated mirror directly; record an intentionally unchanged sidecar as an explicit review result in the change summary.
+1. Read the Claude source and classify each construct as portable core, mechanical syntax, host capability, or unsupported. If a source description changed and `platforms/codex/descriptions.json` overrides that skill, update or remove the override.
+2. Add or update the Codex-only projection rule. Do not edit the generated mirror directly.
 3. Add fixtures for the source signal, generated output, stop boundary, and explicit degradation if needed.
 4. Regenerate with `node scripts/build-codex.mjs`.
 5. Run the release/install checks, both audits, and the full validator:

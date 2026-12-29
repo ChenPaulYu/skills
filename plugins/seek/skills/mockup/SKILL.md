@@ -1,6 +1,6 @@
 ---
 name: mockup
-description: "Build an interactive comparison when the user wants to see or try alternatives before choosing. Use for mockups and behavior comparisons; implementation and persistent records require their own scope."
+description: "Build a clickable comparison so the user can see and try options before choosing. Load before sketching any screen, layout or interaction, even in chat: 做個 mockup, 做幾個版本, 先看再決定. Building the chosen one is /nav:do."
 ---
 
 

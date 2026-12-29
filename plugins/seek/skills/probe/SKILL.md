@@ -1,6 +1,6 @@
 ---
 name: probe
-description: "Test a measurable claim or assess existing measurements. Use for experiments and ablations; preferences belong to seek-mockup and built-feature usage to seek-dogfood."
+description: "Settle a doubt by running a fair test. Load before measuring or reproducing anything, even a quick one-off script: 實際測一下, 有沒有差, 會不會變慢, 比較準. Trying a finished feature as a user is /seek:dogfood."
 ---
 
 

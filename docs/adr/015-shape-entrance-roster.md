@@ -1,10 +1,13 @@
 # ADR-015 — Shape and Seek entrances
 
-Status: accepted · updated 2026-11-22
+Status: accepted · updated 2026-12-29
 
 ## Decision
 
-Shape has four verbs in this trial. Add captures an idea, defines planned work or
+Shape has three verbs: Add, View and Tend. `next` was merged into `nav:do` on 2026-12-29: it
+had no recorded use since launch, a bare "continue" usually meant the current step, and
+picking the next authorized task is the first beat of doing it. The text below describes the
+four-verb trial that preceded this. Add captures an idea, defines planned work or
 updates its original record, including a session save. View reads current progress,
 priorities, blockers and next actions without changing state. Next independently
 loads the necessary state and advances already-authorized ready work; it does not

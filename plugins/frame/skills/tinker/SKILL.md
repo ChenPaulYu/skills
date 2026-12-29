@@ -1,6 +1,6 @@
 ---
 name: tinker
-description: "Build a small interactive object the learner can poke to understand why something behaves as it does: one control, a visible before/after. Use for 讓我改改看, 換個條件會怎樣, or let me play with it. Rendering candidates to choose between belongs to /seek:mockup; choosing a picture belongs to /frame:draw."
+description: "Build a small interactive object with one control so the learner sees why something behaves as it does. Load for 讓我自己改改看, 拉拉看, 換個條件會怎樣. Choosing between designs is /seek:mockup."
 ---
 
 # Tinker — an object to think with

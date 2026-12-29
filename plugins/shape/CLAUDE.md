@@ -1,13 +1,12 @@
 # shape — plugin guide
 
-Shape keeps authorized work resumable through four verbs:
+Shape keeps authorized work resumable through three verbs:
 - add captures ideas, defines planned work, and saves into the original owner.
 - view reads actual progress, blockers and next actions without changes.
 - tend configures a working-record home, registers repos, explicitly migrates legacy work and tidies records.
-- next advances the next ready authorized item, respecting priorities and user gates.
 
 Seek owns clarification, interactive comparisons, experiments and real-use reviews.
-Nav owns engineering, architecture review and shipping. Reuse their protocols and
+Nav owns engineering, picking up the next authorized task, architecture review and shipping. Reuse their protocols and
 existing evidence within the user's scope; no literal automatic skill invocation.
 
 ## Storage and compatibility
@@ -26,7 +25,7 @@ reads and ordinary cleanup do not automatically migrate other projects.
 
 The canonical reader remains in skills/status/scripts for existing source-path clients.
 That directory has no SKILL.md and is not a skill. The builder packages the same
-runtime into add, view, next, tend and Nav consumers. Keep one runtime owner.
+runtime into add, view, tend and Nav consumers. Keep one runtime owner.
 Legacy boards and handoffs remain readable; tend owns separately authorized cleanup.
 
 ## Editing

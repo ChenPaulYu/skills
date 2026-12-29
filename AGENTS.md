@@ -21,7 +21,8 @@ plugin, read its source maintainer guide linked below. Other families need not b
 ## Core principles
 
 1. **Three-layer law (ADR-002).** Each skill fact lives in the lowest layer that still fires it:
-   `description` (every turn: when to summon + one NOT-boundary, ≤3 sentences) → `SKILL.md`
+   `description` (every turn, ≤240 characters: the purpose, the action to load it *before*
+   with phrases the user really says, and the sibling boundary) → `SKILL.md`
    body (on fire: stance and behavior-changing gates only) → `references/` (on demand:
    protocol detail, moved verbatim). Depth = behavior delta ÷ always-resident tokens;
    delete-test each paragraph and compress narration, never gates. A skill is
@@ -90,6 +91,8 @@ skills: [`authoring-failure-modes.md`](docs/authoring-failure-modes.md).
 - **New skill or rename:** write the description carefully, test the main trigger phrasings,
   regenerate the catalog in the same commit, and explain in the commit message why it exists
   and how it avoids stealing siblings' triggers.
+- **Test triggers mid-conversation.** A first message triggers almost any description; misses
+  come from short follow-ups after several turns, when the agent thinks it can just do it.
 - **Shared rule change:** update every skill that restates it in the same commit.
 - **Record-convention change:** when a change to `record-interface.md` or `workspace-records.md`
   leaves existing workspace records in an old shape, list them and ask the user whether to
