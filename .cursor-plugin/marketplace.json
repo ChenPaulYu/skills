@@ -24,7 +24,7 @@
       "name": "seek",
       "source": "seek",
       "description": "Clarify choices, try alternatives, measure claims and use real features.",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "name": "shape",

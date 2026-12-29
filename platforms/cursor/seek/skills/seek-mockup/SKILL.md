@@ -12,13 +12,19 @@ the real app, states and supplied data. Read the user's UI preferences and proje
 design canon before choosing presentation. Label simulated effects; use actual data
 for waveforms, metrics and claims.
 
+**Changing an existing screen:** capture it first, then build from its real markup,
+components and tokens, and show the current screen beside the alternatives. Change only
+what the decision is about; restyle only when style is the question.
+
 Build the smallest interactive artifact that lets the user try the same case in each
 alternative. Make the decision-critical success, failure and cancel behavior run.
 Preserve state on rejected operations and avoid suggesting that a preview default
 is the user's choice. Keep irrelevant controls and styling out of the comparison.
 
 Serve a clickable URL and verify the rendered interaction, using faithful input at
-the relevant viewport. Read `references/browser-check.md` when driving a browser.
+the relevant viewport. Look at the result yourself before handing it over: crowding,
+misalignment, clipped text, blank areas, and drift from the captured screen. Fix those
+first, then give every link in one message. Read `references/browser-check.md` when driving a browser.
 A file or screenshot alone does not establish an operable comparison.
 
 Keep temporary comparisons in session scratch. The selected behavior and reason
